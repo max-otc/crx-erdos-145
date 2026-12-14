@@ -12,7 +12,7 @@ Lean-checked proof of Erdős Problem #145 (formal-conjectures `Erdos145.erdos_14
 
 **Axioms.** `Erdos145.erdos_145` depends on propext, Classical.choice and Quot.sound.
 
-**Credit.** Erdős (1951) proved the limit exists for 0 ≤ α ≤ 2; Hooley and later authors extended the range to α < 11/3. Granville (1998, Theorem 4) proved it for every α under the abc conjecture; the route here is his. The joint radical bound is OpenAI's openai/math result. The Lean here connects it to the formal-conjectures statement. An earlier written proof, public before this Lean proof: peilinliu66-dev, *Joint moments of squarefree gaps in short intervals* ([number-theory-notes `061b9de`](https://github.com/peilinliu66-dev/number-theory-notes/blob/061b9de394ecaa1720b819c1e736705a63142a00/JSP-000146.md), 12 December 2026); not used here.
+**Credit.** Erdős (1951) proved the limit exists for 0 ≤ α ≤ 2; Hooley and later authors extended the range to α < 11/3. Granville (1998, Theorem 4) proved it for every α under the abc conjecture; the route here is his. The joint radical bound is OpenAI's openai/math result. The Lean here connects it to the formal-conjectures statement.
 
 **Build.** Lean v4.35.0-rc2, Mathlib `065356127b1d`: `lake exe cache get && lake build`. The 646 files under `OAI/` are the import closure of the six `OAI` modules that `Moments.lean` imports, from openai/math. `OAI/PATCHES.md` lists four proof-only changes for Mathlib renames; `OAI/SHA256SUMS` lists the SHA-256 of each of the 646 files as shipped.
 

@@ -42,11 +42,6 @@ sources:
     id: "https://www.erdosproblems.com/145"
     relationship: "background"
     note: "Source of the problem."
-  - title: "Joint moments of squarefree gaps in short intervals"
-    type: "note"
-    id: "https://github.com/peilinliu66-dev/number-theory-notes/blob/061b9de394ecaa1720b819c1e736705a63142a00/JSP-000146.md"
-    relationship: "independently-proves"
-    note: "GitHub user peilinliu66-dev, number-theory-notes commit 061b9de (12 December 2026): a written proof of Erdős Problem 145, public before this Lean proof. Not used here."
 related_formalizations:
   - id: "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean"
     relationship: "builds-on"
